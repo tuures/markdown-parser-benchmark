@@ -1,0 +1,32 @@
+{
+  "name": "markdown-parser-benchmark",
+  "version": "1.0.0",
+  "description": "Benchmark of popular Markdown parsers in Node.js",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "markdown",
+    "parser",
+    "benchmark",
+    "performance",
+    "ast"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "benchmark": "node benchmark.js"
+  },
+  "dependencies": {
+    "commonmark": "^0.31.2",
+    "ironmark": "^1.12.1",
+    "litemarkup": "^1.0.1",
+    "markdown-dataset": "^0.1.0",
+    "markdown-it": "^14.1.1",
+    "markdown-wasm": "^1.2.0",
+    "marked": "^18.0.0",
+    "micromark": "^4.0.2",
+    "snarkdown": "^2.0.0",
+    "tinybench": "^3.0.5"
+  }
+}
